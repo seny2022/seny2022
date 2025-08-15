@@ -1,16 +1,40 @@
-## Hi there 👋
+# 👋 Hi there, I'm **Mahmoud Ahmed**
 
-<!--
-**seny2022/seny2022** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 *Aspiring DevOps Engineer | Passionate about Automation & Cloud*  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🌱 Currently Learning
+- 🐳 **Docker** & **Kubernetes**
+- ☁️ **Terraform** & Infrastructure as Code
+- ⚙️ **CI/CD Pipelines** with GitHub Actions & Jenkins
+
+---
+
+## 🔭 Current Projects
+- 🚀 Automating deployment pipelines  
+- 📦 Building containerized applications  
+- ☁️ Experimenting with cloud infrastructure  
+
+---
+
+## 🤝 Open to Collaborate On
+- 🛠️ DevOps-related open-source projects  
+- ⚡ Automation scripts & tools  
+
+---
+
+## 💬 Ask me about
+- 🐧 Linux basics & shell scripting  
+- 🔄 Git & GitHub workflows  
+- 🚀 Getting started in DevOps  
+
+---
+
+## 📫 How to reach me
+- [![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-blue?logo=linkedin)](https://linkedin.com/in/elhosseny363)  
+- 📧 **elhosseny363@gmail.com**
+
+---
+
+⭐ *"I believe in continuous improvement and learning by building real projects."*
